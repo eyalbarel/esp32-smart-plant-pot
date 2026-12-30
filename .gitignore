@@ -1,0 +1,34 @@
+# Local Secrets & Credentials
+firmware/smart_plant_pot/secrets.h
+**/secrets.h
+.env
+*.env
+
+# Heavy Video Media & Raw Office Documents
+*.mp4
+*.mov
+*.avi
+*.mkv
+סרטוני תיעוד/
+*.docx
+*.doc
+
+# Office Temporary Lock Files
+~$*
+
+# Operating System Junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Proteus CAD Backups & Temporary Files
+*.pdsbak
+*.DBK
+*.SDF
+
+# Arduino / PlatformIO Build Artifacts
+build/
+.pio/
+*.elf
+*.bin
+*.hex

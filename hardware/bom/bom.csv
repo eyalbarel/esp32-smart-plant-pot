@@ -1,0 +1,18 @@
+#,Component,Quantity,Unit Price (ILS),Total Price (ILS),Cumulative (ILS)
+1,ESP32 ESP32S DEVKIT Wireless WiFi Bluetooth Development Board - CP2102,1,39.00,39.00,39.00
+2,חיישן לחות 22DHT,1,18.00,18.00,57.00
+3,Capacitive Soil Moisture Sensor,1,28.00,28.00,85.00
+4,חיישן אור התנגדותי LDR,1,1.40,1.40,86.40
+5,128X64 ברזולוציה I2C טורי OLED תצוגה מודל,1,29.00,29.00,115.40
+6,משאבה מיני 3-6 וולט 120 ליטר/לדקה אנכית,1,18.00,18.00,133.40
+7,Tblock-M2,4,0.80,3.20,136.60
+8,Diode,2,Included / Lab stock,0.00,136.60
+9,390 ohm Resistor,2,Included / Lab stock,0.00,136.60
+10,Capacitor 100uF,4,Included / Lab stock,0.00,136.60
+11,Red led,2,0.18,0.36,136.96
+12,1K Resistor,2,Included / Lab stock,0.00,136.96
+13,LD1117V33,1,Included / Lab stock,0.00,136.96
+14,LM7805,1,Included / Lab stock,0.00,136.96
+15,Capacitor 10uF,1,Included / Lab stock,0.00,136.96
+16,Transistor 2N3904,1,Included / Lab stock,0.00,136.96
+,TOTAL,26,,136.96,136.96
